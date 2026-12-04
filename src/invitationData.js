@@ -90,13 +90,13 @@ export const INVITATION_DATA = {
   // تفاصيل المكان وخريطة Google Maps
   location: {
     title: "LOCATION",
-    venueName: "فندق رماج",
-    venueNameAr: "فندق رماج",
+    venueName: "فندق راماج",
+    venueNameAr: "فندق راماج",
     hotelName: "قاعة سيليا",
-    address: "",
-    addressAr: "",
-    googleMapsUrl: "https://maps.google.com/?q=30.023317,31.363165",
-    mapEmbedIframe: "https://maps.google.com/maps?q=30.023317,31.363165&z=15&output=embed"
+    address: "فندق راماج محور المشير طنطاوي - طريق NA - التجمع الخامس",
+    addressAr: "فندق راماج محور المشير طنطاوي - طريق NA - التجمع الخامس",
+    googleMapsUrl: "https://maps.app.goo.gl/8GHVMGPDb6kvGAPa7",
+    mapEmbedIframe: "https://maps.google.com/maps?q=فندق راماج محور المشير طنطاوي - طريق NA - التجمع الخامس&z=15&output=embed"
   },
 
   // تأكيد الحضور ورسائل التهنئة للعروسين (RSVP)
